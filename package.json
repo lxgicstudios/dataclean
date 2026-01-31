@@ -1,0 +1,35 @@
+{
+  "name": "@lxgicstudios/dataclean",
+  "version": "1.0.0",
+  "description": "Data cleaning CLI. Fix dates, normalize text, remove duplicates, handle nulls. Batch data cleaning for CSV/JSON.",
+  "main": "src/index.js",
+  "bin": {
+    "dataclean": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "data",
+    "cleaning",
+    "etl",
+    "normalize",
+    "csv",
+    "json",
+    "cli",
+    "data-processing"
+  ],
+  "author": "LXGIC Studios <lxgicstudios@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lxgicstudios/dataclean.git"
+  },
+  "homepage": "https://github.com/lxgicstudios/dataclean#readme",
+  "bugs": {
+    "url": "https://github.com/lxgicstudios/dataclean/issues"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
